@@ -1,8 +1,8 @@
-name: Demo workflow
-run-name: ${{ github.actor }} is testing out GitHub Actions 🚀
-on: 
-  new_workflow button:
-  
+name: Step Types
+
+on:
+  workflow_dispatch:
+
 jobs:
   Explore-GitHub-Actions:
     runs-on: ubuntu-latest
